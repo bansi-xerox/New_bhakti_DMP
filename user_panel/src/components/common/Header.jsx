@@ -7,14 +7,7 @@ const Header = ({ onFaceSearch, faceSearching }) => {
   const location = useLocation();
   const fileInputRef = useRef(null);
 
-  // Trigger camera / file picker when header face recognition button is clicked
-  const handleFaceTrigger = () => {
-    if (fileInputRef.current) {
-      fileInputRef.current.click();
-    }
-  };
-
-  // Forward the selected face image file to the parent handler
+// abc
   const handleFileChange = (e) => {
     const file = e.target.files?.[0];
     if (file && onFaceSearch) {
@@ -50,7 +43,7 @@ const Header = ({ onFaceSearch, faceSearching }) => {
             onChange={handleFileChange}
           />
 
-          {/* Only render Face Recognition Icon on the Gallery page */}
+          {/* Only render Face Recognition Icon on the Gallery page
           {location.pathname === '/gallery' && (
             <button
               type="button"
@@ -61,7 +54,7 @@ const Header = ({ onFaceSearch, faceSearching }) => {
             >
               <Camera size={20} />
             </button>
-          )}
+          )} */}
 
           {/* Gallery Page Icon Button */}
           <Link

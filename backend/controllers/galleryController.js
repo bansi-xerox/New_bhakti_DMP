@@ -26,7 +26,6 @@ const loadModels = async () => {
     console.error('Failed to load Face-API models:', error);
   }
 };
-
 loadModels();
 
 const uploadToCloudinary = (buffer, options) => {
