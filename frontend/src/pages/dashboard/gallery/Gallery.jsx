@@ -487,15 +487,6 @@ return (
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                 />
-                {searchTerm && (
-                  <button
-                    className="btn btn-sm position-absolute end-0 top-50 translate-middle-y text-muted border-0 bg-transparent"
-                    onClick={() => setSearchTerm('')}
-                    title="Clear search"
-                  >
-                    <XIcon size={16} />
-                  </button>
-                )}
               </div>
 
             
