@@ -474,6 +474,7 @@ return (
               </h4>
               <span className="text-secondary small fw-medium">{filteredItems.length} items found</span>
             </div>
+            {/*hello  */}
 
             <div className="d-flex align-items-center gap-3 mx-auto flex-grow-1" style={{ maxWidth: '600px' }}>
               <div className="search-wrapper flex-grow-1">
